@@ -30,7 +30,7 @@ bigdata-ai wiki는 빅데이터/인공지능을 구현하기 위해 필요한 �
 
 ## 데이터의 입력(input)
 * [input](https://github.com/jhay20ng/bigdata-ai/wiki/input)
-* [read_csv](https://github.com/jhay20ng/bigdata-ai/wiki/read_csv)
+* [pd.read_csv()](https://github.com/jhay20ng/bigdata-ai/wiki/read_csv)
 
 ## 난수(random)
 * [random](https://github.com/jhay20ng/bigdata-ai/wiki/random)
