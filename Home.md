@@ -28,6 +28,9 @@ bigdata-ai wiki는 빅데이터/인공지능을 구현하기 위해 필요한 �
 * [input](https://github.com/jhay20ng/bigdata-ai/wiki/input)
 * [read_csv](https://github.com/jhay20ng/bigdata-ai/wiki/read_csv)
 
+## 난수(random)
+* [random](https://github.com/jhay20ng/bigdata-ai/wiki/random)
+
 ## 데이터의 출력(output)
 * [output](https://github.com/jhay20ng/bigdata-ai/wiki/output)
 
@@ -35,15 +38,16 @@ bigdata-ai wiki는 빅데이터/인공지능을 구현하기 위해 필요한 �
 * [plot](https://github.com/jhay20ng/bigdata-ai/wiki/plot)
 
 ## 예약어(keyword)
+* [keyword](https://github.com/jhay20ng/bigdata-ai/wiki/keyword)
 
 ## 함수(function)
-* [def]
-* [return]
+* [def](https://github.com/jhay20ng/bigdata-ai/wiki/def)
+* [return](https://github.com/jhay20ng/bigdata-ai/wiki/return)
 
 ## 조건문(condition)
-* [if]
-* [elif]
-* [else]
+* [if](https://github.com/jhay20ng/bigdata-ai/wiki/if)
+* [elif](https://github.com/jhay20ng/bigdata-ai/wiki/elif)
+* [else](https://github.com/jhay20ng/bigdata-ai/wiki/else)
 
 ## 반복문(loop)
 * [for](https://github.com/jhay20ng/bigdata-ai/wiki/for)
