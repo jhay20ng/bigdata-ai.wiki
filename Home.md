@@ -2,8 +2,8 @@ Welcome to the bigdata-ai wiki!
 
 # for loop
 
-`for i in seq:
-   body`
+`for i in seq:`
+   `body`
 # 
 ##
 ###
