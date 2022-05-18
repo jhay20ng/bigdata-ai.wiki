@@ -1,6 +1,6 @@
 bigdata-ai wiki에 오신 것을 환영합니다!
 
-bigdata-ai wiki는 빅데이터/인공지능을 구현하기 위해 필요한 파이썬(python) 코드를 github를 통해서 공유하는 것을 목적으로 합니다. 
+bigdata-ai wiki는 빅데이터/인공지능을 구현하기 위해 필요한 파이썬(python) 코드를 github를 통해서 공유하는 것을 목적으로 한다. 
 
 # 파이썬
 ## 파이썬 라이브러리
