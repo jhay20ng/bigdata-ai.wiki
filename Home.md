@@ -2,6 +2,7 @@ bigdata-ai wiki에 오신 것을 환영합니다!
 
 저희는 빅데이터/인공지능을 구현하기 위해 필요한 파이썬(python) 코드를 github를 통해서 공유하고자 합니다.
 
+`
 1. 파이썬 기초 문법
 1.1 파이썬 라이브러리
 [numpy]
@@ -35,5 +36,7 @@ bigdata-ai wiki에 오신 것을 환영합니다!
 [plot]
 - 데이터의 이해
 
-- 
+1.6  
 [for loop](https://github.com/jhay20ng/bigdata-ai/wiki/for-loop)
+
+`
