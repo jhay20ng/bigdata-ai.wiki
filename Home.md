@@ -1,7 +1,9 @@
 Welcome to the bigdata-ai wiki!
 
+# for loop
 
-"`for loop ex i`"를 보세요. 
+`for i in seq:
+   body`
 # 
 ##
 ###
