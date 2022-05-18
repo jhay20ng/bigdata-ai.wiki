@@ -29,7 +29,8 @@ bigdata-ai wiki는 빅데이터/인공지능을 구현하기 위해 필요한 �
 * [산술 연산자(arithmetic operator)](https://github.com/jhay20ng/bigdata-ai/wiki/arithmetic_operator)
 
 ## 데이터의 입력(input)
-* [input](https://github.com/jhay20ng/bigdata-ai/wiki/input)
+* [할당(assignment)](https://github.com/jhay20ng/bigdata-ai/wiki/assignment)
+* [input()](https://github.com/jhay20ng/bigdata-ai/wiki/input)
 * [pd.read_csv()](https://github.com/jhay20ng/bigdata-ai/wiki/read_csv)
 
 ## 난수(random)
