@@ -21,7 +21,7 @@ bigdata-ai wiki는 빅데이터/인공지능을 구현하기 위해 필요한 �
 [matrix]
 [dictionary]
 [series]
-[dataframe]
+[dataframe](https://github.com/jhay20ng/bigdata-ai/wiki/dataframe)
 
 ## 1.3 데이터의 입력
 [할당연산자 '=']
