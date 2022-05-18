@@ -23,8 +23,12 @@ bigdata-ai wiki는 빅데이터/인공지능을 구현하기 위해 필요한 �
 * [series](https://github.com/jhay20ng/bigdata-ai/wiki/series)
 * [dataframe](https://github.com/jhay20ng/bigdata-ai/wiki/dataframe)
 
+## 연산자(operator)
+* [할당 연산자(assignment operator)](https://github.com/jhay20ng/bigdata-ai/wiki/assignment_operator)
+* [비교 연산자(comparison operator)](https://github.com/jhay20ng/bigdata-ai/wiki/comparison_operator)
+* [산술 연산자(arithmetic operator)](https://github.com/jhay20ng/bigdata-ai/wiki/arithmetic_operator)
+
 ## 데이터의 입력(input)
-* [할당연산자 '=']
 * [input](https://github.com/jhay20ng/bigdata-ai/wiki/input)
 * [read_csv](https://github.com/jhay20ng/bigdata-ai/wiki/read_csv)
 
