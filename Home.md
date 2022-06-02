@@ -2,7 +2,7 @@
 ```
 우리는 경남대학교 오픈 소스 동아리 '파이썬(python) + 깃허브(github) = 재밌조(enjoy)' 파이허브조이(pyhubjoy) 입니다.
 파이허브조이(pyhubjoy)는 '열린 배움''열린 실천''열린 나눔'을 목표로 
-지식 자원(knowledge resource)을 생산하고 공유하는 것을 목표로 하는 공동학습체입니다. 
+지식 자원(knowledge resource)을 생산하고 공유하는 것을 목표로 하는 학습공동체입니다. 
 첫번째 활동으로 빅데이터/인공지능 구현에 필요한 파이썬(python) 코드를 
 깃허브(github)를 통해 공유하고자 bigdata-ai wiki를 만들었습니다. 
 ```
