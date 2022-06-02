@@ -10,7 +10,7 @@
 
 # 만든 사람들
 * [Haha]
-* [Gyu]
+* [Gyu](https://github.com/jhay20ng/bigdata-ai/wiki/Gyu)
 * [Jeonga]
 * [Gopse]
 
