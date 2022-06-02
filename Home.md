@@ -8,6 +8,12 @@
 깃허브(github)를 통해 공유하고자 bigdata-ai wiki를 만들었습니다. 
 ```
 
+# 만든 사람들
+* [Haha]
+* [Gyu]
+* [Jeonga]
+* [Gopse]
+
 # 파이썬
 ## 파이썬 라이브러리
 * [numpy](https://github.com/jhay20ng/bigdata-ai/wiki/numpy)
